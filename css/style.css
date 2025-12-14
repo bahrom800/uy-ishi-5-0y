@@ -479,4 +479,52 @@
     }
 }
 
-/* RESPONSIVE DESIGN END */
+.news--card{
+    width: 387px;
+    height: 557px;
+    background-color: #7c7a7a;
+}
+.news--card__text{
+    display: flex;
+    align-items: center;
+    gap: 240px;
+    margin-top: 15px;
+    margin-left: 10px;
+}
+.news--card__text h4 {
+    color: white;
+}
+.news--card__p{
+    color: rgb(204, 204, 204);
+   
+}
+.pp{
+    margin-top: 15px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.news--cards {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 30px;
+}
+.imag{
+    width: 100%;
+}
+@media (max-width: 900px) {
+    .news--cards {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+    .news--card__text{
+        gap: 80px;
+    }
+
+    .news--card {
+        width: 48%;
+        min-width: 220px;
+        margin-top: 40px;
+    }
+}
