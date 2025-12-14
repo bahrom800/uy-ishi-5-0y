@@ -1,0 +1,482 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    list-style: none;
+    text-decoration: none;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.main-header {
+    background-color: rgb(68, 67, 67);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 80px;
+}
+
+.lalay {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 30px
+}
+
+.nav-list {
+    display: flex !important;
+    flex-direction: row;
+    align-items: center;
+    opacity: 1;
+    transform: none;
+    pointer-events: auto;
+    position: static;
+    background: none;
+    width: auto;
+    height: auto;
+    gap: 40px;
+    transition: none;
+}
+
+.logo--main {
+    margin-bottom: 20px;
+}
+
+.nav-list.open {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.nav-item a {
+    color: white;
+}
+
+.lang-select {
+    border-radius: 100px;
+    padding: 6px;
+
+}
+
+.main--toogle {
+
+    display: none;
+    width: 70px;
+    height: 70px;
+    cursor: pointer;
+}
+
+.hero--section {
+    background-image: url('../imgaes/hero.png');
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    min-height: 550px;
+    height: 550px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.hero--section h1 {
+    color: #fff;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.hero--section button {
+    padding: 14px 36px;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(90deg, #ff9800 0%, #ff5722 100%) !important;
+    color: #fff;
+    cursor: pointer;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+    transition: background0.2s, transform 0.2s;
+}
+
+.hero--section button:hover {
+    background: linear-gradient(90deg, #ff5722 0%, #ff9800 100%) !important;
+    transform: translateY(-2px) scale(1.04);
+}
+
+#modelar {
+    background-color: rgb(68, 67, 67);
+    padding: 50px 0;
+}
+
+.modelar--text__h2 {
+    color: white;
+}
+
+.modelar--text__p {
+    color: rgb(224, 223, 223);
+}
+
+.modelar--cards {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.modelar--cards__ul {
+    width: 100%;
+    max-width: 320px;
+    min-width: 0;
+    height: auto;
+    color: white;
+    text-align: end;
+    word-break: break-word;
+    overflow-wrap: break-word;
+    box-sizing: border-box;
+}
+
+.modelar--cards__ul li a {
+    color: rgb(204, 203, 203);
+}
+
+.modelar--btn {
+    padding: 12px 32px;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(90deg, #00c6ff 0%, #0072ff 100%);
+    color: #fff;
+    cursor: pointer;
+    font-weight: 600;
+    box-shadow: 0 4px 16px rgba(0, 114, 255, 0.15);
+    transition: background0.2s, transform 0.2s, box-shadow 0.2s;
+    outline: none;
+    display: block;
+    margin: 0 auto;
+}
+
+.modelar--btn:hover,
+.modelar--btn:focus {
+    background: linear-gradient(90deg, #0072ff 0%, #00c6ff 100%);
+    transform: translateY(-2px) scale(1.05);
+    box-shadow: 0 8px 24px rgba(0, 114, 255, 0.25);
+}
+
+#biz {
+    background-color: rgb(68, 67, 67);
+    padding: 50px 0;
+}
+
+.biz--text__h2 {
+    color: white;
+    text-align: center;
+}
+
+.biz--text__p {
+    color: rgb(224, 223, 223);
+    text-align: center;
+    margin-top: 20px;
+}
+
+.biz--card {
+    width: 285px;
+    height: 286px;
+    margin-top: 70px;
+    position: relative;
+    padding-left: 18px;
+}
+
+.biz--card:not(:first-child)::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 15px;
+    bottom: 15px;
+    width: 2px;
+    border-radius: 2px;
+    background: linear-gradient(180deg, #3d3d3d 0%, #a0a0a0 100%);
+    opacity: 0.8;
+}
+
+.biz--card::before {
+    content: none;
+}
+
+.biz--card h5 {
+    color: white;
+    text-align: center;
+    margin-top: 25px;
+
+}
+
+.biz--card img {
+    display: block;
+    margin: 0 auto;
+    margin-top: 20px;
+}
+
+.biz--card button {
+    display: block;
+    margin: 20px auto 0 auto;
+    padding: 10px 24px;
+    font-size: 1rem;
+    border: none;
+    margin-top: 60px;
+    border-radius: 20px;
+    background: linear-gradient(90deg, #ff9800 0%, #ff5722 100%);
+    color: #fff;
+    cursor: pointer;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+    transition: background0.2s, transform 0.2s;
+}
+
+.biz--cards {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+#logotip {
+    background-color: rgb(68, 67, 67);
+    padding: 50px 0;
+}
+
+.log {
+    display: grid;
+    grid-template-columns: 3fr 3fr 3fr 3fr 3fr;
+    padding-top: 50px;
+}
+
+.logos {
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+    justify-content: center;
+}
+
+.logos h3 {
+    color: white;
+    text-align: center;
+}
+
+#news {
+    background-color: rgb(68, 67, 67);
+    padding: 50px 0;
+}
+
+.news {
+    color: white;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.news--p {
+    color: rgb(224, 223, 223);
+    text-align: center;
+    margin-top: 20px;
+}
+
+
+@media (max-width: 1200px) {
+    .container {
+        max-width: 1000px;
+        padding: 16px;
+    }
+
+    .modelar--cards__ul {
+        display: none;
+    }
+
+    .log {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+@media (max-width: 900px) {
+    .container {
+        max-width: 700px;
+        padding: 12px;
+    }
+
+
+    .main-header {
+        flex-direction: column;
+        height: auto;
+        padding: 10px 0;
+    }
+
+    .nav-list {
+        flex-direction: column;
+        gap: 18px;
+        width: 100%;
+        align-items: flex-start;
+    }
+
+    .log {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .biz--cards {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .biz--card {
+        width: 48%;
+        min-width: 220px;
+        margin-top: 40px;
+    }
+}
+
+@media (max-width: 600px) {
+    .container {
+        max-width: 98vw;
+        padding: 8px;
+    }
+
+
+    .main-header {
+        flex-direction: column;
+        height: auto;
+        padding: 8px 0;
+    }
+
+    .nav-list {
+        flex-direction: column;
+        gap: 12px;
+        width: 100%;
+        align-items: flex-start;
+    }
+
+    .hero--section {
+        min-height: 220px;
+        height: 220px;
+        gap: 12px;
+    }
+
+    .hero--section h1 {
+        font-size: 1.1rem;
+        margin-bottom: 10px;
+    }
+
+    .hero--section button {
+        padding: 8px 16px;
+        font-size: 0.95rem;
+    }
+
+    .lalay {
+        flex-direction: column;
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .modelar--cards {
+        flex-direction: column;
+        align-items: center;
+        gap: 18px;
+    }
+
+    .modelar--cards__ul {
+        width: 100%;
+        max-width: 100vw;
+        min-width: 0;
+        text-align: center;
+        padding: 0 8px;
+        display: none;
+    }
+
+    .modelar--btn {
+        width: 100%;
+        min-width: 120px;
+    }
+
+    .biz--cards {
+        flex-direction: column;
+        align-items: center;
+        gap: 18px;
+    }
+
+    .biz--card {
+        width: 98vw;
+        min-width: 180px;
+        margin-top: 30px;
+    }
+
+    .log {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .modelar--cards>div:first-child img {
+        width: 120px;
+        max-width: 60vw;
+        height: auto;
+        display: block;
+        margin: 0 auto 10px auto;
+    }
+
+    .modelar--btn {
+        width: 80%;
+        min-width: 80px;
+        font-size: 0.95rem;
+        padding: 8px 0;
+        margin-top: 8px;
+    }
+}
+
+@media (max-width: 400px) {
+    .container {
+        padding: 2px;
+    }
+
+    .hero--section {
+        min-height: 100px;
+        height: 100px;
+        gap: 6px;
+    }
+
+    .hero--section h1 {
+        font-size: 0.8rem;
+    }
+
+    .hero--section button {
+        padding: 6px 10px;
+        font-size: 0.8rem;
+    }
+
+    .modelar--cards__ul {
+        font-size: 0.9rem;
+        padding: 0 2px;
+    }
+
+    .biz--card {
+        width: 99vw;
+        min-width: 120px;
+        margin-top: 18px;
+    }
+
+    .log {
+        grid-template-columns: 1fr;
+    }
+
+    .modelar--cards>div:first-child img {
+        width: 80px;
+        max-width: 90vw;
+    }
+
+    .modelar--btn {
+        width: 95%;
+        font-size: 0.85rem;
+        padding: 6px 0;
+    }
+}
+
+/* RESPONSIVE DESIGN END */
